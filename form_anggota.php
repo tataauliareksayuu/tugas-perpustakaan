@@ -70,6 +70,7 @@ $status = isset($_GET["status"]) ? $_GET["status"] : "";
 <div class="container">
 
     <h1>Pendaftaran Anggota Perpustakaan</h1>
+    <a href = "data.php" METHOD="POST">Lihat Data Anggota</a>
 
     <?php if ($status === "sukses") { ?>
         <p class="sukses">
